@@ -1,0 +1,181 @@
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  background-image: url(imagem/sakura.gif);
+  background-position: center;
+  background-attachment: fixed;
+  background-size: 100%;
+}
+
+#menu {
+  background-color: rgb(254, 223, 225);
+  margin: -30px;
+  width: 250px;
+  height: 1000px;
+  text-align: center;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+
+.logo {
+  margin-top: 10px;
+  width: 200px;
+  border-radius: 50%;
+  border: 6px double rgb(217, 217, 217);
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+
+h1,
+h2 {
+  font-size: 1.2 rem;
+  color: #000000;
+  text-shadow: rgb(0, 0, 0, 1);
+  font-family: sans-serif;
+  font-family: "Ultra", serif;
+}
+
+.links1 {
+  color: #000000;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  transition: all 0.75 ease;
+}
+
+.links1:hover,
+.info2:hover,
+.info3:hover,
+.info4:hover,
+.info5:hover,
+.info6:hover,
+.info7:hover,
+.info8:hover {
+  color: black;
+  background-color: #f5f5f5;
+  font-size: 1.6rem;
+  font-weight: 700;
+  transition: all ease-out 1s;
+  height: auto;
+}
+
+header {
+  float: left;
+}
+
+main {
+  color: #000000;
+}
+
+.info1 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 23rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+
+  box-shadow: 6px 6px 6px rgb(254, 223, 225);
+}
+.info2 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info3 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info4 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info5 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info6 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info7 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+.info8 {
+  background-color: rgb(254, 223, 225);
+  margin: 2rem 1rem 0.5rem 7rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  height: 200px;
+  width: 300px;
+  box-shadow: 6px 6px 6px rgb(0, 0, 0, 1);
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+}
+footer{
+  color: #000000;
+  background-color: rgb(254, 223, 225);;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 1.5rem;
+  clear: both;
+  text-align: center;
+  padding: 0.5;
+}
+p,li,summary{
+  font-family: sans-serif;
+}
+
+summary{
+  margin-top: 20px;
+}
+h3{
+  text-align: center;
+  font-size: 1.5rem;
+  font-family: sans-serif;
+  text-shadow: 6px 6px 6px color(0,0,0,0,4);
+}
+
+.mapa{
+display: flex;
+justify-content: center;
+margin-top: 1rem;
+padding: 5rem;
+}
+
+.grafico{
+  width: 800;
+  padding:5rem;
+  
+}
